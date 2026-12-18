@@ -1,8 +1,43 @@
 # Changelog
 
-## 1.4.0
+## 1.3.14
 
-🚀 Experimental publishing support via different query
+### Patch Changes
+
+🐛 Security: update frontend dependencies to fix CVEs
+
+## 1.3.13
+
+### Patch Changes
+
+🐛 Security: bump moment, ip-address and fast-uri to patched versions, and pin `@grafana/*` packages to 13.1.9
+🐛 Apply TLS to broker connections made through the secure socks proxy
+
+## 1.3.12
+
+### Patch Changes
+
+⚙️ Chore: dependency updates
+🐛 Fix a connection freeze between Grafana and the plugin under heavy query load by updating google.golang.org/grpc to v1.85.0 ([grpc/grpc-go#9330](https://github.com/grpc/grpc-go/issues/9330))
+
+## 1.3.11
+
+### Patch Changes
+
+⚙️ Update backend dependencies
+⚙️ Update Node.js to v24.22.1
+
+## 1.3.10
+
+### Patch Changes
+
+⚙️ Update Go to 1.27.3
+
+## 1.3.9
+
+### Patch Changes
+
+🐛 Fix security vulnerabilities (CVE-2026-102278, CVE-2026-102276, CVE-2026-102990)
 
 ## 1.3.8
 
